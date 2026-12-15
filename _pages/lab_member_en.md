@@ -8,15 +8,17 @@ Motoshi Nishimura (Project Assistant Prof.)<br>
 
 **［Student］**<br>
 __*Graduate Students*__<br>
-Seikou Fukazawa (M1) - *Spatiotemporal distribution of precipitation in the Japanese alpine region*<br>
-Shizuki Mizoe (M1) – *Temporal variation in Snow Covered area in Mt. Norikura*<br>
+Seikou Fukazawa (M1) - *A Study on the Usability of the ERA5-Land Reanalysis Precipitation Dataset in the Japanese Central Mountainous Region*<br>
+Shizuki Mizoe (M1) – *Snow Cover Variations and Their Causes in the Japanese Central Mountainous Region Based on Satellite Data*<br>
 
 __*Undergraduate Students*__<br>
 Yuki Hisada (B4) – *A Study on the meteorological and glaciological environment at the SIGMA-A site in northwestern Greenland*<br>
 Momoya Hiraga (B4) – *Research on avalanches in the Japanese alpine region*<br>
 Yoshiaki Miwa (B4) – *A study on impurities in snow surface at Kamikochi*<br>
 Kosuke Wakimoto (B4) – *A study on differences in meteorological conditions between forested and open areas in Kamikochi*<br>
-Natsumi Murata (B3) – TBD<br>
+Hiona Ogura (B3) - *Spatiotemporal Distribution of Snow Depth in Mountainous Areas Using UAV Aerial Images*<br>
+Hiroki Matsumoto (B3) - *Spatiotemporal Distribution of Snow Depth in Forested Areas of Mountainous Regions Using UAV-LiDAR*<br>
+Natsumi Murata (B3) - *Quantitative Evaluation of Clouds and Radiative Forcing Using Panoramic Camera Images*<br>
 
 **［Graduates］**<br>
 March 2025<br>
